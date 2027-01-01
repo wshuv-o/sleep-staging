@@ -1,0 +1,28 @@
+{
+ "va": 77.78516057585824,
+ "args": {
+  "fold": 5,
+  "cache": "cache_ftf",
+  "tag": "ftf_test",
+  "warm": false,
+  "delta": true,
+  "trans": 0.3,
+  "n1w": 1.0,
+  "layers": 1,
+  "d": 128,
+  "L": 60,
+  "fdrop": 0.0,
+  "paug": 0.0,
+  "ntr": 0,
+  "extra": "",
+  "lr": 0.0003,
+  "passes": 30,
+  "patience": 5,
+  "bs": 16,
+  "seed": 7,
+  "eval_only": false,
+  "test": true,
+  "patch": 0
+ },
+ "te": 73.92129971515983
+}
